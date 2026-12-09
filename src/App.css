@@ -7,7 +7,7 @@
 :root {
   --primary-color: hsl(0, 60%, 20%);
   --secondary-color: hsl(0, 60%, 35%);
-  --highlight-color: antiquewhite;
+  --highlight-color: rgb(0, 0, 0);
 
   --text-primary-color: var(var(--primary-color));
 
@@ -156,4 +156,12 @@ button {
   font-size: 30px;
   outline: none;
   border: 5px solid var(--secondary-color);
+}
+
+/* Error Message */
+.error-message {
+  color: red;
+  font-size: 18px;
+  margin-top: 5px;
+  text-align: right;
 }
